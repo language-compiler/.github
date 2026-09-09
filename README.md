@@ -1,4 +1,4 @@
-#SLANG - Language & Compiler
+##SLANG - Language & Compiler
 
 
 Official organization for the **S-Lang Programming Language** and the **Byngo Compiler**.
